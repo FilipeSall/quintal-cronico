@@ -1,0 +1,2 @@
+codex exec gpt-6-luna (temporária)
+prompt: Fotografia de estúdio, formato paisagem 3:2, fundo azul-quase-preto (#00020B): um livro aberto sobre uma mesa escura; das páginas do livro saem linhas finas de luz que se desdobram em um mapa urbano modernista (eixos e quadras de Brasília, em linhas douradas), como se o texto escapasse do livro para a cidade. Pequenos quadrados de QR code luminosos marcam pontos no mapa. Luz lateral suave, sombras profundas. Sem texto legível.

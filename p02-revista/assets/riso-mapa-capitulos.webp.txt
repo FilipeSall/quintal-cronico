@@ -1,0 +1,5 @@
+Composição temporária (protótipo 02, Livro expandido em circuito), 1536x1024 (3:2), webp q84, 2026-12-06.
+Fontes: capas reais em ../../assets/substack/ (samarcanda, relato-de-campo, presente, fantasmagorica, pais-dos-sonhos), processadas no riso abaixo e reduzidas a miniaturas 190x238 com margem de papel e fio de tinta, giradas de -4° a 4°.
+Traçado de ruas desenhado à mão em magick -draw (linhas de tinta #00020B de 1-4 px, um eixo curvo); percurso em tracejado rosa #FF3EA5 de 9 px ligando cinco paradas (círculos rosa com fio de tinta) e uma parada vazia (círculo de papel), sem nomes de ruas nem cidade real.
+Processo "riso" (ImageMagick 7.1.2, magick), sem IA generativa: recorte e redimensionamento a meia resolução; tinta #00020B = luminância (-colorspace gray -auto-level -level 0%,50%) em retícula h6x6o a 45°; rosa #FF3EA5 = separação de vermelhos (-fx "1-min(1,max(0,(r-g)*2.2-0.18)+(1-g)*0.1)") em retícula h6x6o a 15°, deslocada +4+3 px (fora de registro); ampliação 2x com -filter point; tintas compostas sobre papel #DEDFDA. Paleta só papel + duas tintas.
+Estudo: não é um mapa real do circuito. Substituir pelo mapa quando houver ruas e datas.

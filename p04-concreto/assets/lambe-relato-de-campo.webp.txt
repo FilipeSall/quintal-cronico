@@ -1,0 +1,5 @@
+Composição temporária (protótipo 04, 2026-12-06). Substituir por foto real de um lambe-lambe do circuito.
+Arte: capa REAL de "Relato de Campo" (assets/substack/relato-de-campo.webp, colagem do cliente), aplicada pixel a pixel, sem redesenho.
+Suporte: foto gerada por Codex gpt-6-luna (thread 01a24d73-4ad1-7142-b491-eff70cdb7e46), pilar de concreto de fôrma de tábua com cartaz lambe-lambe EM BRANCO e adesivo em branco, luz encoberta.
+Prompt do suporte: Fotografia documental diurna, luz de céu encoberto, formato retrato 4:5: um pilar largo de concreto aparente com marcas de fôrma de tábua horizontais, em Brasília, enquadrado quase de frente. Colado no pilar, um cartaz de papel lambe-lambe completamente em branco [...] Paleta neutra e mineral. Sem texto, sem imagens no cartaz, sem pessoas, sem cores saturadas.
+Montagem (ImageMagick): capa com saturação 90%, distorção em perspectiva sobre os quatro cantos do cartaz, multiplicada pela luminância do papel (rugas e bolhas da cola aparecem); QR esquemático não funcional (padrão aleatório com três marcadores) multiplicado sobre o adesivo; recorte 880x1100 centrado no pilar (sem o céu). WebP q82.

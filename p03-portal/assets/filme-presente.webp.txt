@@ -1,0 +1,4 @@
+Composição temporária (ImageMagick 7.1.2, 2026-12-06), sem geração por IA.
+Fonte: capa real do Substack assets/substack/presente.webp ("Presente", 12 nov 2026; obra de Daniel Seiffert / Quintal Crônico).
+Processo: capa ampliada para 1600 px de largura, recorte 16:9 (1600×900, deslocamento vertical 340 px), brilho 72%, saturação 82%, véu índigo #0C1240 a 12%, vinheta preta. WebP q82.
+Uso: pôster do bloco de vídeo em Projetos narrativos e experimentais (p03-portal). Trocar pelo quadro real do vídeo quando ele existir.

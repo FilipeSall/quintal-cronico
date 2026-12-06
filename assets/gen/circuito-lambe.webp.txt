@@ -1,0 +1,1 @@
+codex exec gpt-6-luna; prompt: lambe-lambe psicodélico com QR num muro brutalista de Brasília à noite (temporária)

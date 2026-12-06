@@ -1,0 +1,2 @@
+codex exec gpt-6-luna (temporária)
+prompt: Fotografia cinematográfica, formato paisagem 16:9, quarto escuro às 4h20 da manhã: criado-mudo com um rádio-relógio digital antigo de LEDs vermelhos de sete segmentos mostrando 04:20, um celular com tela acesa mostrando uma gravação de áudio, um copo d'água. A janela ao fundo deixa entrar um azul profundo de madrugada. Leve dupla exposição de pétalas de rosa flutuando. Muito escuro, alto contraste, sem pessoas. Nenhum outro texto além dos dígitos 04:20.

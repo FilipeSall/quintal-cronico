@@ -1,0 +1,2 @@
+codex exec gpt-6-luna (temporária)
+prompt: Fotografia surreal e onírica, formato paisagem 16:9, hora azul ao amanhecer em Brasília: os pilotis de concreto aparente de um bloco de superquadra modernista, colunas em perspectiva profunda, piso vazio. No meio dos pilotis, um roseiral vermelho cresce do concreto e um cavalo azul-escuro está parado olhando para a câmera. Névoa baixa. Céu azul profundo quase preto. Paleta: cinza concreto, azul profundo, vermelho das rosas. Composição rigorosa e simétrica, sem pessoas, sem texto. Granulação de filme.

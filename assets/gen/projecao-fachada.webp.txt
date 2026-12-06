@@ -1,0 +1,2 @@
+codex exec gpt-6-luna (temporária)
+prompt: Fotografia noturna documental, formato paisagem 16:9: uma colagem psicodélica maximalista (rosas, estátuas gregas, peixes dourados, galáxias, ondas) projetada por um projetor sobre a fachada de concreto brutalista de um edifício modernista em Brasília. Pequeno público em silhueta no gramado em primeiro plano. Céu #00020B. Cores saturadas da projeção contrastando com o concreto. Sem texto legível.

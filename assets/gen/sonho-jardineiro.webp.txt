@@ -1,0 +1,2 @@
+codex exec gpt-6-luna (temporária)
+prompt: Pintura digital surreal em estilo de colagem fotográfica, formato retrato 4:5: um jardineiro visto de costas num roseiral de um palácio persa à noite, sob luar azul; ao fundo, uma figura alta e escura (a Morte) com cara de espanto entre os arcos; um cavalo branco selado espera. Atmosfera de sonho vívido, bordas levemente borradas como memória. Paleta: azul-noite profundo, vermelho das rosas, dourado dos arcos. Sem texto.

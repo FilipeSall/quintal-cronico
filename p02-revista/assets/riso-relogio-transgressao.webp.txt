@@ -1,0 +1,4 @@
+Composição temporária (protótipo 02, Sumário), 1080x1350 (4:5), webp q82, 2026-12-06.
+Fonte: capa real ../../assets/substack/transgressao.webp (colagem de Quintal Crônico, 03 dez. 2026), recorte 540x675+0+30 (relógio romano, céu estrelado, caveira).
+Processo "riso" (ImageMagick 7.1.2, magick), sem IA generativa: recorte e redimensionamento a meia resolução; tinta #00020B = luminância (-colorspace gray -auto-level -level 0%,50%) em retícula h6x6o a 45°; rosa #FF3EA5 = separação de vermelhos (-fx "1-min(1,max(0,(r-g)*2.2-0.18)+(1-g)*0.1)") em retícula h6x6o a 15°, deslocada +4+3 px (fora de registro); ampliação 2x com -filter point; tintas compostas sobre papel #DEDFDA. Paleta só papel + duas tintas.
+Substituir por material real do cliente.

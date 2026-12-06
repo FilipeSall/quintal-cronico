@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quintal Crônico — Programa de Literatura por Correspondência</title>
+<meta name="description" content="Quintal Crônico: crônicas, contos, poemas e ensaios com colagem, toda quinta às quatro e vinte da manhã. Artefatos Bidimensionais, livro expandido em circuito, colagens e audiovisual.">
+<meta name="theme-color" content="#C9C7C0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2300020B'/%3E%3Crect x='6' y='6' width='9' height='9' fill='%23C9C7C0'/%3E%3Crect x='17' y='17' width='9' height='9' fill='%23B3122E'/%3E%3C/svg%3E">
+<link rel="preload" href="../shared/fonts/jost/jost-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/fonts/jost/jost.css">
+<link rel="stylesheet" href="../shared/fonts/spectral/spectral.css">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg class="definicoes" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="seta" viewBox="0 0 24 24">
+      <path d="M12 21V4.5M5 11.25 12 4.25l7 7" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="tocar" viewBox="0 0 24 24">
+      <path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>
+    </symbol>
+    <symbol id="pausar" viewBox="0 0 24 24">
+      <path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z" fill="currentColor"/>
+    </symbol>
+    <symbol id="fechar" viewBox="0 0 24 24">
+      <path d="M5.5 5.5l13 13M18.5 5.5l-13 13" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square"/>
+    </symbol>
+    <filter id="agua" x="-8%" y="-14%" width="116%" height="128%" color-interpolation-filters="sRGB">
+      <feTurbulence id="agua-ruido" type="fractalNoise" baseFrequency="0.010 0.028" numOctaves="1" seed="11" result="ruido"/>
+      <feColorMatrix in="ruido" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0 1" result="ruidoOpaco"/>
+      <feFlood flood-color="#000" flood-opacity="1" result="plano"/>
+      <feDiffuseLighting in="plano" surfaceScale="0" diffuseConstant="1" lighting-color="#fff" result="luz">
+        <fePointLight id="agua-luz" x="-2000" y="-2000" z="150"/>
+      </feDiffuseLighting>
+      <feComponentTransfer in="luz" result="poca">
+        <feFuncR type="gamma" exponent="4"/>
+        <feFuncG type="gamma" exponent="4"/>
+        <feFuncB type="gamma" exponent="4"/>
+      </feComponentTransfer>
+      <feComposite in="ruidoOpaco" in2="poca" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="ondaLocal"/>
+      <feComposite in="ondaLocal" in2="poca" operator="arithmetic" k1="0" k2="1" k3="-0.5" k4="0.5" result="mapa"/>
+      <feDisplacementMap id="agua-deslocamento" in="SourceGraphic" in2="mapa" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="placa" id="topo">
+  <div class="pagina placa-grade">
+    <a class="placa-marca" href="#topo">
+      <span class="placa-marca-nome">Quintal Crônico</span>
+      <span class="placa-marca-eixo">Eixo das quintas · 4h20</span>
+    </a>
+    <nav class="placa-nav" aria-label="Principal">
+      <ul>
+        <li><a href="#projetos"><svg class="seta" style="--giro: 0deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg><span>Projetos</span></a></li>
+        <li><a href="#historias"><svg class="seta" style="--giro: 45deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg><span>Histórias</span></a></li>
+        <li><a href="#sobre"><svg class="seta" style="--giro: 90deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg><span>Sobre</span></a></li>
+        <li><a href="#contato"><svg class="seta" style="--giro: 135deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg><span>Contato</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="abertura pagina grade" aria-labelledby="titulo-poema" data-abertura>
+    <div class="poema" data-poema>
+      <h1 id="titulo-poema" class="poema-titulo">
+        <span class="sr-only">Quintal Crônico</span>
+        <span class="poema-grade" aria-hidden="true" data-poema-grade>
+          <span class="celula">Q</span><span class="celula">U</span><span class="celula">I</span><span class="celula">N</span><span class="celula">T</span><span class="celula">A</span><span class="celula">L</span>
+          <span class="celula">C</span><span class="celula">R</span><span class="celula">Ô</span><span class="celula">N</span><span class="celula">I</span><span class="celula">C</span><span class="celula">O</span>
+        </span>
+      </h1>
+    </div>
+
+    <div class="abertura-texto">
+      <p class="abertura-tese">Programa de Literatura por Correspondência.</p>
+      <p class="abertura-apoio">Crônicas, contos, poemas e ensaios, cada um nascido junto com a sua colagem. Doses homeopáticas de psicodelia semanal, toda quinta às quatro e vinte da manhã.</p>
+      <div class="acoes">
+        <a class="botao botao-tinta" href="#projetos">Ver os blocos<svg class="seta" style="--giro: 180deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></a>
+        <a class="botao botao-fio" href="https://quintalcronico.substack.com/subscribe">Assinar<svg class="seta" style="--giro: 45deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></a>
+      </div>
+      <button class="poema-pausa" type="button" aria-pressed="false" data-poema-pausa hidden>
+        <svg class="icone icone-pausar" aria-hidden="true" focusable="false"><use href="#pausar"/></svg>
+        <svg class="icone icone-tocar" aria-hidden="true" focusable="false"><use href="#tocar"/></svg>
+        <span data-poema-pausa-rotulo>Pausar o poema</span>
+      </button>
+    </div>
+
+    <figure class="abertura-laje">
+      <img src="../assets/gen/brutal-pilotis.webp" width="1600" height="900" fetchpriority="high" decoding="async" alt="Pilotis de concreto de um bloco de superquadra na hora azul; entre as colunas cresce um roseiral vermelho e um cavalo escuro olha para quem chega.">
+      <figcaption>Debaixo do bloco, o roseiral</figcaption>
+    </figure>
+  </section>
+
+  <section class="projetos pagina" id="projetos" aria-labelledby="titulo-projetos">
+    <div class="secao-cabeca grade">
+      <h2 id="titulo-projetos" class="secao-titulo">Projetos</h2>
+      <p class="secao-lead">Quatro blocos sobre os mesmos pilotis: a obra feita para uma pessoa, o livro que vai para a rua, as colagens e o que ainda está virando imagem em movimento.</p>
+    </div>
+
+    <article class="bloco bloco-a grade" aria-labelledby="bloco-a">
+      <figure class="bloco-a-capa">
+        <img src="../assets/substack/artefato-bidimensional.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Artefato Bidimensional: silhueta verde diante de uma moldura dourada com bustos clássicos em série, olhos e um peixe.">
+      </figure>
+      <div class="bloco-texto bloco-a-texto">
+        <h3 class="bloco-titulo" id="bloco-a"><span class="placa-bloco"><span class="placa-bloco-rotulo">Bloco</span> <span class="placa-bloco-letra">A</span></span> <span class="bloco-nome">Artefatos Bidimensionais</span></h3>
+        <p>Uma obra feita para uma pessoa só. Começa com uma entrevista guiada; da conversa saem memórias, imagens e frases que viram colagem e texto.</p>
+        <p>O que mais um artefato pode virar (uma página privada, som, movimento) ainda está sendo desenhado.</p>
+        <blockquote class="citacao-curta">
+          <p>“Você olha no relógio, ela é pontual.”</p>
+          <footer>de <a href="https://quintalcronico.substack.com/p/artefato-bidimensional">Artefato Bidimensional</a>, onde o formato aparece pela primeira vez</footer>
+        </blockquote>
+        <a class="botao botao-tinta" href="#contato" data-motivo="artefato">Conversar sobre um artefato<svg class="seta" style="--giro: 90deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></a>
+      </div>
+    </article>
+
+    <article class="bloco bloco-b campo-azul grade" aria-labelledby="bloco-b">
+      <div class="bloco-texto bloco-b-texto">
+        <h3 class="bloco-titulo" id="bloco-b"><span class="placa-bloco"><span class="placa-bloco-rotulo">Bloco</span> <span class="placa-bloco-letra">B</span></span> <span class="bloco-nome">Livro expandido em circuito</span></h3>
+        <p>Um livro que sai da estante e vai para a rua. Capítulos espalhados pela cidade em QR codes: num muro, num ponto de ônibus, debaixo de um bloco.</p>
+        <p>A ordem de leitura é o caminho que você faz.</p>
+        <p class="status"><span class="status-ponto" aria-hidden="true"></span>Status: em desenvolvimento</p>
+      </div>
+      <figure class="bloco-b-mapa">
+        <svg viewBox="0 0 400 320" role="img" aria-labelledby="mapa-titulo mapa-desc" focusable="false">
+          <title id="mapa-titulo">Mapa esquemático do circuito</title>
+          <desc id="mapa-desc">Dois eixos que se cruzam, como no plano da cidade, com quadras ao longo do eixo curvo e seis pontos de QR ligados por um caminho tracejado: a ordem de leitura.</desc>
+          <g class="mapa-quadras">
+            <rect x="58" y="96" width="22" height="22"/><rect x="88" y="112" width="22" height="22"/><rect x="120" y="126" width="22" height="22"/><rect x="152" y="136" width="22" height="22"/>
+            <rect x="226" y="136" width="22" height="22"/><rect x="258" y="126" width="22" height="22"/><rect x="290" y="112" width="22" height="22"/><rect x="320" y="96" width="22" height="22"/>
+            <rect x="70" y="56" width="22" height="22"/><rect x="104" y="74" width="22" height="22"/><rect x="274" y="74" width="22" height="22"/><rect x="308" y="56" width="22" height="22"/>
+          </g>
+          <path class="mapa-eixo" d="M200 20V300"/>
+          <path class="mapa-eixo" d="M30 70Q200 250 370 70"/>
+          <path class="mapa-caminho" d="M64 228L108 120L200 162L286 108L332 236L200 286"/>
+          <g class="mapa-qr">
+            <g transform="translate(56 220)"><rect width="16" height="16"/><rect class="qr-furo" x="4" y="4" width="4" height="4"/><rect class="qr-furo" x="8" y="8" width="4" height="4"/></g>
+            <g transform="translate(100 112)"><rect width="16" height="16"/><rect class="qr-furo" x="8" y="4" width="4" height="4"/><rect class="qr-furo" x="4" y="8" width="4" height="4"/></g>
+            <g transform="translate(192 154)"><rect width="16" height="16"/><rect class="qr-furo" x="4" y="4" width="8" height="4"/><rect class="qr-furo" x="4" y="8" width="4" height="4"/></g>
+            <g transform="translate(278 100)"><rect width="16" height="16"/><rect class="qr-furo" x="4" y="8" width="8" height="4"/></g>
+            <g transform="translate(324 228)"><rect width="16" height="16"/><rect class="qr-furo" x="4" y="4" width="4" height="8"/><rect class="qr-furo" x="8" y="4" width="4" height="4"/></g>
+            <g transform="translate(192 278)"><rect width="16" height="16"/><rect class="qr-furo" x="8" y="8" width="4" height="4"/><rect class="qr-furo" x="4" y="4" width="4" height="4"/></g>
+          </g>
+          <text class="mapa-rotulo" x="208" y="34">EIXO</text>
+          <text class="mapa-rotulo" x="40" y="252">INÍCIO</text>
+          <text class="mapa-rotulo" x="214" y="312">FIM?</text>
+        </svg>
+        <figcaption>Esquema provisório: a cidade como sumário.</figcaption>
+      </figure>
+      <figure class="bloco-b-foto">
+        <img src="assets/lambe-relato-de-campo.webp" width="880" height="1100" loading="lazy" decoding="async" alt="A colagem de Relato de Campo, uma mulher feita de galáxia no deserto com rosa dos ventos e redemoinho, colada como lambe-lambe num pilar de concreto de fôrma; logo abaixo do cartaz, um adesivo com QR code.">
+      </figure>
+    </article>
+
+    <article class="bloco bloco-c" aria-labelledby="bloco-c">
+      <div class="bloco-c-cabeca grade">
+        <h3 class="bloco-titulo" id="bloco-c"><span class="placa-bloco"><span class="placa-bloco-rotulo">Bloco</span> <span class="placa-bloco-letra">C</span></span> <span class="bloco-nome">Colagens</span></h3>
+        <p class="bloco-c-texto">Cada texto nasce com uma colagem. Doze delas, de setembro a dezembro de 2026, assentadas aqui como azulejo, uma por módulo.</p>
+      </div>
+      <ul class="azulejos" role="list">
+        <li><a href="https://quintalcronico.substack.com/p/transgressao"><img src="../assets/substack/transgressao.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Transgressão: caveira com brinco de pérola, relógio, corações em forma de pirulito e ondas pintadas à maneira de Van Gogh."><span class="azulejo-legenda"><span class="azulejo-titulo">Transgressão</span><time datetime="2026-12-03">03 dez</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/samarcanda"><img src="../assets/substack/samarcanda.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Samarcanda: cavalo azul alado, varanda com rosas, um homem de costas e ladrilhos."><span class="azulejo-legenda"><span class="azulejo-titulo">Samarcanda</span><time datetime="2026-11-26">26 nov</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/artefato-bidimensional"><img src="../assets/substack/artefato-bidimensional.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Artefato Bidimensional: silhueta verde diante de uma moldura dourada com bustos clássicos em série, olhos e um peixe."><span class="azulejo-legenda"><span class="azulejo-titulo">Artefato Bidimensional</span><time datetime="2026-11-19">19 nov</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/presente"><img src="../assets/substack/presente.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Presente: elevador com um corpo, neurônios e bolhas com um peixe dourado."><span class="azulejo-legenda"><span class="azulejo-titulo">Presente</span><time datetime="2026-11-12">12 nov</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/fantasmagorica"><img src="../assets/substack/fantasmagorica.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Fantasmagórica: figuras cobertas por lençol de fantasma, de óculos, uma onda japonesa e um livro."><span class="azulejo-legenda"><span class="azulejo-titulo">Fantasmagórica</span><time datetime="2026-11-05">05 nov</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/pais-dos-sonhos"><img src="../assets/substack/pais-dos-sonhos.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de País dos Sonhos: escada com coelhos, um planeta, um olho e um cacto."><span class="azulejo-legenda"><span class="azulejo-titulo">País dos Sonhos</span><time datetime="2026-10-29">29 out</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/deja-vu"><img src="../assets/substack/deja-vu.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Déjà-Vu: televisão, olho chorando, peixe e tabuleiro."><span class="azulejo-legenda"><span class="azulejo-titulo">Déjà-Vu</span><time datetime="2026-10-22">22 out</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/punicao-pisciana"><img src="../assets/substack/punicao-pisciana.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Punição Pisciana: robôs, peixe dourado de terno e uma placa-mãe."><span class="azulejo-legenda"><span class="azulejo-titulo">Punição Pisciana</span><time datetime="2026-10-15">15 out</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/autocritica"><img src="../assets/substack/autocritica.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Autocrítica: ondas, um submarino amarelo e uma baleia."><span class="azulejo-legenda"><span class="azulejo-titulo">Autocrítica</span><time datetime="2026-10-08">08 out</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/relato-de-campo"><img src="../assets/substack/relato-de-campo.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Relato de Campo: mulher feita de galáxia no deserto, rosa dos ventos e redemoinho."><span class="azulejo-legenda"><span class="azulejo-titulo">Relato de Campo</span><time datetime="2026-10-01">01 out</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/operacao-boquinha-de-siri"><img src="../assets/substack/operacao-boquinha-de-siri.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Operação Boquinha de Siri: boca com dentes de ouro, a Terra, um trem e um astronauta."><span class="azulejo-legenda"><span class="azulejo-titulo">Operação Boquinha de Siri</span><time datetime="2026-09-24">24 set</time></span></a></li>
+        <li><a href="https://quintalcronico.substack.com/p/o-translucido-processo-de-morrer"><img src="../assets/substack/o-translucido-processo-de-morrer.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de O translúcido processo de morrer: moldura dourada, mão, figura translúcida roxa e coluna."><span class="azulejo-legenda"><span class="azulejo-titulo">O translúcido processo de morrer</span><time datetime="2026-09-17">17 set</time></span></a></li>
+      </ul>
+    </article>
+
+    <article class="bloco bloco-d grade" aria-labelledby="bloco-d">
+      <figure class="video" data-video>
+        <div class="video-quadro">
+          <img src="assets/projecao-deja-vu.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A colagem de Déjà-Vu, com televisão, olho chorando e tabuleiro, projetada na empena cega de um bloco de superquadra ao anoitecer; algumas pessoas assistem sentadas no gramado.">
+          <button class="video-tocar" type="button" aria-expanded="false" aria-controls="video-aviso" data-video-tocar>
+            <svg class="icone" aria-hidden="true" focusable="false"><use href="#tocar"/></svg>
+            <span>Assistir à apresentação</span>
+          </button>
+          <div class="video-aviso" id="video-aviso" role="region" aria-labelledby="video-aviso-titulo" tabindex="-1" hidden data-video-aviso>
+            <p class="video-aviso-titulo" id="video-aviso-titulo">Ainda não tem vídeo aqui.</p>
+            <p>Este quadro está guardado para o vídeo de apresentação dos projetos, que está em produção. Quando ele existir, toca neste mesmo lugar.</p>
+            <button class="botao botao-claro" type="button" data-video-fechar>Fechar aviso<svg class="icone" aria-hidden="true" focusable="false"><use href="#fechar"/></svg></button>
+          </div>
+        </div>
+        <figcaption>Espaço reservado: vídeo de apresentação dos projetos (em produção).</figcaption>
+      </figure>
+      <div class="bloco-texto bloco-d-texto">
+        <h3 class="bloco-titulo" id="bloco-d"><span class="placa-bloco"><span class="placa-bloco-rotulo">Bloco</span> <span class="placa-bloco-letra">D</span></span> <span class="bloco-nome">Audiovisual</span></h3>
+        <p>Projetos narrativos e experimentais em som e imagem em movimento. Estão em produção; o primeiro vídeo entra no quadro ao lado.</p>
+      </div>
+    </article>
+  </section>
+
+  <div class="cobogo" aria-hidden="true">
+    <svg width="100%" height="100%" focusable="false">
+      <defs>
+        <pattern id="cobogo-modulo" width="120" height="120" patternUnits="userSpaceOnUse">
+          <rect width="120" height="120" fill="#1D3FA0"/>
+          <path transform="translate(3 3)" fill="#00020B" fill-opacity="0.38" fill-rule="evenodd" d="M0 0H120V120H0Z M32 60a28 28 0 1 0 56 0a28 28 0 1 0-56 0Z M0 0H28A28 28 0 0 1 0 28Z M120 28A28 28 0 0 1 92 0H120Z M92 120A28 28 0 0 1 120 92V120Z M0 92A28 28 0 0 1 28 120H0Z M46 0L60 14L74 0Z M46 120L60 106L74 120Z M0 46L14 60L0 74Z M120 46L106 60L120 74Z"/>
+          <path fill="#D6D4CD" fill-rule="evenodd" d="M0 0H120V120H0Z M32 60a28 28 0 1 0 56 0a28 28 0 1 0-56 0Z M0 0H28A28 28 0 0 1 0 28Z M120 28A28 28 0 0 1 92 0H120Z M92 120A28 28 0 0 1 120 92V120Z M0 92A28 28 0 0 1 28 120H0Z M46 0L60 14L74 0Z M46 120L60 106L74 120Z M0 46L14 60L0 74Z M120 46L106 60L120 74Z"/>
+          <path d="M0 0.5H120M0.5 0V120" stroke="#00020B" stroke-opacity="0.28" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#cobogo-modulo)"/>
+    </svg>
+  </div>
+
+  <section class="historias pagina" id="historias" aria-labelledby="titulo-historias">
+    <div class="secao-cabeca grade">
+      <h2 id="titulo-historias" class="secao-titulo">Histórias</h2>
+      <p class="secao-lead">Toda quinta, às quatro e vinte da manhã, uma carta sai pelo Substack. Não leve a sério tudo o que você vê por aqui.</p>
+    </div>
+
+    <article class="destaque campo-rosa grade" aria-labelledby="destaque-titulo">
+      <a class="destaque-capa" href="https://quintalcronico.substack.com/p/samarcanda" tabindex="-1" aria-hidden="true">
+        <img src="../assets/substack/samarcanda.webp" width="900" height="1125" loading="lazy" decoding="async" alt="">
+      </a>
+      <div class="destaque-corpo">
+        <h3 class="destaque-titulo" id="destaque-titulo"><a href="https://quintalcronico.substack.com/p/samarcanda">Samarcanda</a></h3>
+        <p class="destaque-data"><time datetime="2026-11-26">26 nov 2026</time></p>
+        <p class="destaque-poema">
+          <span class="sr-only">um sonho tão vívido que não sei se sonhei ou vivi</span>
+          <span class="destaque-poema-grade" aria-hidden="true">
+            <span style="--c: 1; --l: 1">um sonho</span>
+            <span style="--c: 3; --l: 2">tão vívido</span>
+            <span style="--c: 1; --l: 3">que não sei</span>
+            <span style="--c: 2; --l: 4">se</span>
+            <span class="destaque-poema-forte" style="--c: 3; --l: 4">sonhei</span>
+            <span style="--c: 4; --l: 5">ou</span>
+            <span class="destaque-poema-forte" style="--c: 5; --l: 6">vivi</span>
+          </span>
+        </p>
+      </div>
+      <div class="destaque-trechos">
+        <blockquote><p>“São quatro e vinte da manhã e, mais uma vez, me aconteceu de novo”</p></blockquote>
+        <blockquote><p>“O medo de me esquecer me fez não só sonhar essa história, mas sonhar que a gravei também.”</p></blockquote>
+        <blockquote><p>“Tenho um encontro marcado com ele em Samarcanda esta noite.”</p></blockquote>
+      </div>
+      <div class="destaque-fecho">
+        <p class="destaque-resumo">O narrador acorda às 4h20 e grava um áudio para não esquecer o sonho: era jardineiro de um palácio, viu a Morte no roseiral, fugiu para o sultão e ganhou um cavalo para ir a Samarcanda. Mas a Morte tinha um encontro marcado com ele lá, naquela noite.</p>
+        <a class="botao botao-claro" href="https://quintalcronico.substack.com/p/samarcanda">Ler Samarcanda no Substack<svg class="seta" style="--giro: 45deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></a>
+      </div>
+    </article>
+
+    <div class="semana">
+      <h3 class="subtitulo-secao">Últimas quintas</h3>
+      <ul class="semana-lista" role="list">
+        <li class="semana-item semana-transgressao">
+          <article aria-labelledby="sem-transgressao">
+            <img src="../assets/substack/transgressao.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Transgressão: caveira com brinco de pérola, relógio, corações em forma de pirulito e ondas pintadas à maneira de Van Gogh.">
+            <h4 class="semana-titulo" id="sem-transgressao"><a href="https://quintalcronico.substack.com/p/transgressao">Transgressão</a></h4>
+            <p class="semana-sub">para quem já se sentiu com defeito de fábrica</p>
+            <p class="semana-data"><time datetime="2026-12-03">03 dez 2026</time></p>
+            <blockquote class="semana-trecho"><p>“Não preciso mais ser cruel com os personagens que residem nos meus galpões.”</p></blockquote>
+          </article>
+        </li>
+        <li class="semana-item semana-presente">
+          <article aria-labelledby="sem-presente">
+            <p class="contagem" aria-hidden="true"><span>Trinta e quatro.</span><span>Trinta e três.</span><span>Trinta e dois.</span></p>
+            <h4 class="semana-titulo" id="sem-presente"><a href="https://quintalcronico.substack.com/p/presente">Presente</a></h4>
+            <p class="semana-sub">porquanto não há outro momento senão este</p>
+            <p class="semana-data"><time datetime="2026-11-12">12 nov 2026</time></p>
+            <blockquote class="semana-trecho"><p>“Segure a minha mão. Prazer, eu sou a voz da sua cabeça enquanto tudo isso se sucede.”</p><p class="sr-only">“Trinta e quatro. Trinta e três. Trinta e dois.”</p></blockquote>
+            <img class="semana-miniatura" src="../assets/substack/presente.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Colagem de Presente: elevador com um corpo, neurônios e bolhas com um peixe dourado.">
+          </article>
+        </li>
+        <li class="semana-item semana-artefato">
+          <article aria-labelledby="sem-artefato">
+            <h4 class="semana-titulo" id="sem-artefato"><a href="https://quintalcronico.substack.com/p/artefato-bidimensional">Artefato Bidimensional</a></h4>
+            <p class="semana-sub">porque a oportunidade vem na hora certa</p>
+            <p class="semana-data"><time datetime="2026-11-19">19 nov 2026</time></p>
+            <blockquote class="semana-trecho"><p>“Você olha no relógio, ela é pontual.”</p></blockquote>
+            <p class="semana-nota">Em segunda pessoa: um guarda de museu observa uma visitante numa galeria de colagens.</p>
+            <img class="semana-sala" src="assets/galeria-artefato.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A colagem de Artefato Bidimensional emoldurada numa parede de concreto de galeria; uma visitante de costas olha a obra e, ao fundo, um guarda de museu observa.">
+          </article>
+        </li>
+      </ul>
+    </div>
+
+    <div class="recentes">
+      <h3 class="subtitulo-secao">Mais para trás</h3>
+      <ol class="recentes-lista" role="list">
+        <li class="recente"><img src="../assets/substack/fantasmagorica.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/fantasmagorica">Fantasmagórica</a></h4><p class="recente-sub">só mais esta história</p><p class="recente-data"><time datetime="2026-11-05">05 nov 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/pais-dos-sonhos.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/pais-dos-sonhos">País dos Sonhos</a></h4><p class="recente-sub">frustrei-me que já haviam inventado o conceito que eu gostaria de criar</p><p class="recente-data"><time datetime="2026-10-29">29 out 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/deja-vu.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/deja-vu">Déjà-Vu</a></h4><p class="recente-sub">você já leu este texto antes</p><p class="recente-data"><time datetime="2026-10-22">22 out 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/punicao-pisciana.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/punicao-pisciana">Punição Pisciana</a></h4><p class="recente-sub">pra não dizer que não alertei do problema político das big techs</p><p class="recente-data"><time datetime="2026-10-15">15 out 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/autocritica.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/autocritica">Autocrítica</a></h4><p class="recente-sub">a atividade que sempre demandaram da Gauche</p><p class="recente-data"><time datetime="2026-10-08">08 out 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/relato-de-campo.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/relato-de-campo">Relato de Campo</a></h4><p class="recente-sub">porque é preciso se perder para se encontrar</p><p class="recente-data"><time datetime="2026-10-01">01 out 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/operacao-boquinha-de-siri.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/operacao-boquinha-de-siri">Operação Boquinha de Siri</a></h4><p class="recente-sub">a poucos dias da eleição, mais uma delação de abrir a boca</p><p class="recente-data"><time datetime="2026-09-24">24 set 2026</time></p></li>
+        <li class="recente"><img src="../assets/substack/o-translucido-processo-de-morrer.webp" width="900" height="1125" loading="lazy" decoding="async" alt=""><h4 class="recente-titulo"><a href="https://quintalcronico.substack.com/p/o-translucido-processo-de-morrer">O translúcido processo de morrer</a></h4><p class="recente-sub">uma ode a Brás Cubas</p><p class="recente-data"><time datetime="2026-09-17">17 set 2026</time></p></li>
+      </ol>
+      <div class="recentes-rodape">
+        <figure class="leitores">
+          <blockquote>
+            <p>“Bom demais. O plot twist me fez rir alto.”</p>
+            <p>“Me veio todinha a carta da morte do Tarô.”</p>
+          </blockquote>
+          <figcaption>Comentários de leitores no Substack</figcaption>
+        </figure>
+        <a class="link-seta" href="https://quintalcronico.substack.com/archive">Todo o arquivo no Substack<svg class="seta" style="--giro: 45deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre pagina" id="sobre" aria-labelledby="titulo-sobre">
+    <div class="secao-cabeca grade">
+      <h2 id="titulo-sobre" class="secao-titulo">Sobre</h2>
+    </div>
+
+    <div class="manifesto">
+      <p class="m-bloco m-quintal">
+        <span class="m-linha m-palavra">Quintal</span>
+        <span class="m-linha" style="--c: 2; --g: 0deg">é onde a casa guarda o que não cabe na sala:</span>
+        <span class="m-linha" style="--c: 5; --g: -1.5deg">a planta que ninguém plantou,</span>
+        <span class="m-linha" style="--c: 8; --g: 2.5deg">a cadeira de três pernas,</span>
+        <span class="m-linha" style="--c: 3; --g: -0.8deg">o que a gente ainda não teve coragem de jogar fora.</span>
+      </p>
+      <p class="m-bloco m-cronico">
+        <span class="m-palavra m-palavra-derivando"><span class="sr-only">Crônico</span><span aria-hidden="true"><span>C</span><span>r</span><span>ô</span><span>n</span><span>i</span><span>c</span><span>o</span></span></span>
+        <span class="m-linha m-volta">é o que volta.</span>
+      </p>
+      <figure class="m-quarto">
+        <img src="../assets/gen/quarto-0420.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Quarto escuro de madrugada: um rádio-relógio de números vermelhos marca 04:20 ao lado de um celular que grava um áudio e de um copo d’água; pétalas de rosa flutuam na luz azul da janela.">
+      </figure>
+      <p class="m-bloco m-carta">
+        <span class="m-linha">Toda quinta, às quatro e vinte da manhã, chega uma carta.</span>
+        <span class="m-linha" style="--c: 1; --g: 1deg">Às vezes é crônica, às vezes conto, poema ou ensaio.</span>
+        <span class="m-linha" style="--c: 2; --g: -1.2deg">Sempre vem com uma colagem que nasceu junto com o texto.</span>
+      </p>
+      <blockquote class="m-bloco m-tese campo-azul">
+        <p>“É um Programa de Literatura por Correspondência, não uma tese de doutorado.”</p>
+      </blockquote>
+      <p class="m-bloco m-psicodelia">
+        <span class="m-linha">A psicodelia daqui não é cogumelo nem arco-íris.</span>
+        <span class="m-linha" style="--c: 2; --g: 1.8deg">É a hora em que você acorda sem saber se sonhou ou viveu,</span>
+        <span class="m-linha" style="--c: 5; --g: -2.6deg">e resolve escrever antes de esquecer.</span>
+      </p>
+      <blockquote class="m-bloco m-aviso">
+        <p>“Não leve a sério tudo o que você vê por aqui.”</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="contato pagina" id="contato" aria-labelledby="titulo-contato">
+    <div class="contato-grade grade">
+      <div class="contato-cabeca">
+        <h2 id="titulo-contato" class="secao-titulo contato-titulo">Escreva uma carta.</h2>
+        <p class="contato-apoio">Para ler, encomendar um artefato ou inventar alguma coisa junto.</p>
+        <p class="contato-alternativa">Prefere só receber as cartas? <a href="https://quintalcronico.substack.com/subscribe">Ou assine o Substack</a>.</p>
+      </div>
+
+      <div class="laje">
+        <form class="carta" novalidate data-carta aria-describedby="carta-nota">
+          <p class="carta-nota" id="carta-nota">Protótipo: o formulário funciona, mas não envia nada.</p>
+          <p class="carta-resumo" role="alert" data-carta-resumo></p>
+          <div class="campo">
+            <label for="carta-nome">Nome</label>
+            <input id="carta-nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
+            <p class="campo-erro" id="erro-nome" data-erro-para="nome"></p>
+          </div>
+          <div class="campo">
+            <label for="carta-email">E-mail</label>
+            <input id="carta-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="erro-email">
+            <p class="campo-erro" id="erro-email" data-erro-para="email"></p>
+          </div>
+          <fieldset class="campo campo-motivo" aria-describedby="erro-motivo">
+            <legend>Motivo</legend>
+            <div class="motivos">
+              <label class="motivo"><input type="radio" name="motivo" value="ler"><span>Quero ler</span></label>
+              <label class="motivo"><input type="radio" name="motivo" value="artefato"><span>Artefato bidimensional</span></label>
+              <label class="motivo"><input type="radio" name="motivo" value="colaborar"><span>Colaborar</span></label>
+              <label class="motivo"><input type="radio" name="motivo" value="outra"><span>Outra coisa</span></label>
+            </div>
+            <p class="campo-erro" id="erro-motivo" data-erro-para="motivo"></p>
+          </fieldset>
+          <div class="campo campo-mensagem">
+            <label for="carta-mensagem">Mensagem</label>
+            <textarea id="carta-mensagem" name="mensagem" rows="6" required aria-describedby="erro-mensagem"></textarea>
+            <p class="campo-erro" id="erro-mensagem" data-erro-para="mensagem"></p>
+          </div>
+          <div class="carta-acoes">
+            <button class="botao botao-tinta" type="submit">Enviar carta<svg class="seta" style="--giro: 90deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></button>
+          </div>
+        </form>
+
+        <div class="carta-guardada" role="status" tabindex="-1" hidden data-carta-guardada>
+          <p class="carta-guardada-titulo">Carta guardada.</p>
+          <p>Isto é um protótipo: nada foi enviado ainda. Quando o site estiver de pé, é daqui que ela sai.</p>
+          <div class="carta-acoes">
+            <button class="botao botao-fio" type="button" data-carta-outra>Escrever outra carta</button>
+            <a class="link-seta" href="https://quintalcronico.substack.com/subscribe">Assinar o Substack<svg class="seta" style="--giro: 45deg" aria-hidden="true" focusable="false"><use href="#seta"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <svg class="rosa" viewBox="-90 -90 180 180" aria-hidden="true" focusable="false">
+        <rect class="rosa-petala rosa-p1" x="-74" y="-74" width="148" height="148" transform="rotate(8)"/>
+        <rect class="rosa-petala rosa-p2" x="-58" y="-58" width="116" height="116" transform="rotate(30)"/>
+        <rect class="rosa-petala rosa-p3" x="-44" y="-44" width="88" height="88" transform="rotate(52)"/>
+        <rect class="rosa-petala rosa-p4" x="-31" y="-31" width="62" height="62" transform="rotate(74)"/>
+        <rect class="rosa-petala rosa-p5" x="-19" y="-19" width="38" height="38" transform="rotate(96)"/>
+        <rect class="rosa-petala rosa-p6" x="-8" y="-8" width="16" height="16" transform="rotate(118)"/>
+      </svg>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="pagina rodape-grade">
+    <p class="rodape-assinatura" aria-hidden="true"><span>q</span><span>u</span><span>i</span><span>n</span><span>t</span><span>a</span><span>l</span><span> </span><span>c</span><span>r</span><span>ô</span><span>n</span><span>i</span><span>c</span><span>o</span></p>
+    <div class="rodape-info">
+      <p>© 2026 Daniel Seiffert · Quintal Crônico</p>
+      <p>Publicado às quintas, 4h20.</p>
+    </div>
+    <nav class="rodape-links" aria-label="Substack">
+      <ul role="list">
+        <li><a href="https://quintalcronico.substack.com/">Substack</a></li>
+        <li><a href="https://quintalcronico.substack.com/archive">Arquivo</a></li>
+        <li><a href="https://quintalcronico.substack.com/subscribe">Assinar</a></li>
+      </ul>
+    </nav>
+    <a class="rodape-central" href="../index.html">Central de protótipos</a>
+  </div>
+</footer>
+</body>
+</html>

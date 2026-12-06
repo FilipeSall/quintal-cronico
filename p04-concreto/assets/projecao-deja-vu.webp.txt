@@ -1,0 +1,5 @@
+Composição temporária (protótipo 04, 2026-12-06). Pôster do espaço reservado de vídeo; substituir pelo frame do vídeo real.
+Arte: capa REAL de "Déjà-Vu" (assets/substack/deja-vu.webp, colagem do cliente), cortada nas laterais para 853x1125 e aplicada sem redesenho.
+Suporte: foto gerada por Codex gpt-6-luna (thread 01a24d73-4ad1-7ad2-8eab-2c0a7924167a), empena cega de bloco residencial de superquadra no crepúsculo com um retângulo de luz de projetor VAZIO, público em silhueta no gramado.
+Prompt do suporte: Fotografia documental no crepúsculo, formato paisagem 16:9: empena cega de concreto aparente de um bloco residencial modernista de superquadra de Brasília, sobre pilotis [...] um projetor lança um retângulo de luz branca uniforme e vazio [...] Paleta contida. Sem texto, sem imagem dentro do retângulo, sem cores saturadas, sem prédios famosos.
+Montagem (ImageMagick): capa com saturação 85% e desfoque 0,7px; luz projetada simulada por screen sobre o tom ambiente do concreto (pretos sobem para o cinza da empena) e multiplicada pela textura da empena; halo de 22% em screen. 1600x900, WebP q82.

@@ -1,0 +1,5 @@
+Composição temporária (protótipo 04, 2026-12-06). Ilustra o post "Artefato Bidimensional" (guarda de museu observa uma visitante numa galeria de colagens); substituir por foto real.
+Arte: capa REAL de "Artefato Bidimensional" (assets/substack/artefato-bidimensional.webp, colagem do cliente), redimensionada para a moldura, sem redesenho.
+Suporte: foto gerada por Codex gpt-6-luna (thread 01a24d73-4ad1-7542-9bdc-b801d9308761), galeria de parede de concreto de fôrma de tábua com moldura de interior EM BRANCO, visitante de costas e guarda de museu.
+Prompt do suporte: Fotografia de vista de instalação, formato paisagem 16:9, galeria de arte com parede de concreto aparente com marcas de fôrma de tábua [...] uma única moldura fina de madeira escura, retrato 4:5, com o interior completamente em branco [...] um guarda de museu de pé [...] uma visitante de costas. Paleta neutra. Sem texto, sem imagem dentro da moldura, sem cores saturadas.
+Montagem (ImageMagick): capa multiplicada pela queda de luz do spot no interior da moldura. 1600x900, WebP q82.

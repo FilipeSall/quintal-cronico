@@ -1,0 +1,4 @@
+Composição temporária (ImageMagick 7.1.2, 2026-12-06), sem geração por IA.
+Fontes: capas reais do Substack em assets/substack/: autocritica.webp, fantasmagorica.webp, pais-dos-sonhos.webp, deja-vu.webp, relato-de-campo.webp (obra de Daniel Seiffert / Quintal Crônico).
+Processo: muro noturno #0B0D18 com grão gaussiano leve; cinco capas inteiras (4:5) reduzidas para 360–400 px, brilho 80–96%, saturação 80%, grão 6%, giradas entre -2,5° e 2,4°, coladas como lambe-lambes com sombra curta; vinheta e escurecimento radial; véu índigo #0C1240 a 10%. 1536×1024 (3:2), WebP q84.
+Uso: Livro expandido em circuito (p03-portal). Trocar por fotografia real dos QR codes na cidade quando existir.
