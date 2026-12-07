@@ -50,6 +50,10 @@
   const regioes = {};
   let quadroPedido = false;
   let ultimoTempo = 0;
+  let ultimoGiro = 0;
+  let escalaEscrita = '';
+  let cameraAplicada = '';
+  let fimDoGesto = 0;
   let ignorarClique = false;
   let focoProgramatico = false;
   let cameraAntesDoIndice = null;
@@ -152,10 +156,25 @@
     else ultimoTempo = 0;
   }
 
+  function marcarGesto() {
+    if (!raiz.classList.contains('em-gesto')) raiz.classList.add('em-gesto');
+    window.clearTimeout(fimDoGesto);
+    fimDoGesto = window.setTimeout(() => raiz.classList.remove('em-gesto'), 260);
+  }
+
   function aplicarCamera() {
+    const chave = `${camera.x.toFixed(2)}|${camera.y.toFixed(2)}|${camera.s.toFixed(4)}|${tela.w}|${tela.h}|${tela.topo}`;
+    if (chave === cameraAplicada) return;
+    const mudouEscala = cameraAplicada && cameraAplicada.split('|')[2] !== camera.s.toFixed(4);
+    cameraAplicada = chave;
+    if (mudouEscala) marcarGesto();
     const { tx, ty } = deslocamento();
     plano.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0) scale(${camera.s.toFixed(4)})`;
-    plano.style.setProperty('--escala-camera', camera.s.toFixed(4));
+    const escala = compacto() ? camera.s.toFixed(3) : '1';
+    if (escala !== escalaEscrita) {
+      escalaEscrita = escala;
+      plano.style.setProperty('--escala-camera', escala);
+    }
     atualizarReguas(tx, ty);
     atualizarMinimapa();
     atualizarRegiaoAtual();
@@ -447,7 +466,8 @@
     if (reduzirMovimento.matches || !mesaAtiva() || !letrasVivas.length) return false;
     let ativo = false;
     const { x: px, y: py } = telaParaPlano(ponteiro.x, ponteiro.y);
-    const vivo = ponteiro.ativo && !arraste.moveu;
+    const cameraParada = !arraste.moveu && !movimento.voo && movimento.vx === 0 && movimento.vy === 0 && performance.now() - ultimoGiro > 200;
+    const vivo = ponteiro.ativo && cameraParada;
     const suavizar = 1 - Math.exp(-dt / 150);
     const raio2 = RAIO_FORMA * RAIO_FORMA;
     for (const letra of letrasVivas) {
@@ -462,9 +482,16 @@
       if (Math.abs(alvo - novo) < 0.03) novo = alvo;
       else ativo = true;
       letra.atual = novo;
-      if (Math.abs(novo - letra.escrito) > 0.05 || (novo === alvo && letra.escrito !== alvo)) {
-        letra.el.style.setProperty('--elsh', novo.toFixed(2));
-        letra.escrito = novo;
+      const degrau = Math.round(novo);
+      if (degrau !== letra.escrito) {
+        if (degrau === ELSH_BASE) {
+          letra.el.classList.remove('viva');
+          letra.el.style.removeProperty('--elsh');
+        } else {
+          letra.el.style.setProperty('--elsh', String(degrau));
+          letra.el.classList.add('viva');
+        }
+        letra.escrito = degrau;
       }
     }
     return ativo;
@@ -804,6 +831,7 @@
       cancelarVoo();
       movimento.vx = 0;
       movimento.vy = 0;
+      ultimoGiro = performance.now();
       const fator = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? tela.h : 1;
       if (e.ctrlKey || e.metaKey) {
         zoomEm(e.clientX, e.clientY, camera.s * Math.exp(-e.deltaY * fator * 0.0025));
@@ -951,6 +979,7 @@
       letra.atual = ELSH_BASE;
       letra.escrito = ELSH_BASE;
       letra.el.style.removeProperty('--elsh');
+      letra.el.classList.remove('viva');
     });
   }
 

@@ -11,7 +11,7 @@
   --erro: #9B1C14;
   --linha-malha: rgba(236, 230, 218, 0.055);
   --linha-malha-fina: rgba(236, 230, 218, 0.028);
-  --f-forma: "Handjet", "Courier New", monospace;
+  --f-forma: "Handjet Repouso", "Handjet", "Courier New", monospace;
   --f-leitura: "Alegreya", Georgia, "Times New Roman", serif;
   --sombra-papel: 0 1px 1px rgba(0, 0, 0, 0.35), 0 16px 30px -12px rgba(0, 0, 0, 0.75);
   --sombra-papel-alta: 0 2px 2px rgba(0, 0, 0, 0.3), 0 28px 44px -14px rgba(0, 0, 0, 0.8);
@@ -265,7 +265,8 @@ input, textarea { caret-color: var(--erro); }
 }
 
 [data-forma-viva] { font-variation-settings: "ELSH" var(--elsh-base), "ELGR" 1; }
-[data-forma-viva] .letra { display: inline-block; font-variation-settings: "ELSH" var(--elsh, var(--elsh-base)), "ELGR" 1; }
+[data-forma-viva] .letra { display: inline-block; }
+[data-forma-viva] .letra.viva { font-family: "Handjet", "Courier New", monospace; font-variation-settings: "ELSH" var(--elsh, var(--elsh-base)), "ELGR" 1; }
 [data-forma-viva] .palavra { display: inline-block; white-space: nowrap; }
 
 .sumario {
@@ -959,7 +960,8 @@ html.mesa-ativa .mesa-plano {
 }
 
 html.mesa-ativa.arrastando .mesa-plano,
-html.mesa-ativa.voando .mesa-plano { will-change: transform; }
+html.mesa-ativa.voando .mesa-plano,
+html.mesa-ativa.em-gesto .mesa-plano { will-change: transform; }
 
 html.mesa-ativa .sumario { display: none; }
 
