@@ -1,0 +1,50 @@
+.hero-v1 .entrada__obra {
+  grid-column: 2 / 7;
+}
+
+.hero-v1 .entrada__texto {
+  grid-column: 8 / 13;
+}
+
+.lanterna--retrato {
+  aspect-ratio: 3 / 4;
+  width: min(100%, 70vh * 0.75);
+  width: min(100%, 70svh * 0.75);
+}
+
+@media (max-width: 79.99rem) {
+  .hero-v1 .entrada__obra {
+    grid-column: 1 / 7;
+  }
+
+  .hero-v1 .entrada__texto {
+    grid-column: 7 / 13;
+  }
+}
+
+@media (max-width: 63.99rem) {
+  .hero-v1 .entrada__obra,
+  .hero-v1 .entrada__texto {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .hero-v1 .entrada__obra {
+    grid-column: 1 / 7;
+  }
+
+  .hero-v1 .entrada__texto {
+    grid-column: 7 / -1;
+  }
+
+  .lanterna--retrato {
+    width: min(100%, 60svh * 0.75);
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .lanterna--retrato {
+    width: min(100%, 50svh * 0.75);
+  }
+}

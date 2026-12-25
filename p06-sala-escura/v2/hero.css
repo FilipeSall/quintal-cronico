@@ -1,0 +1,64 @@
+.hero-v2 .entrada__obra {
+  grid-column: 2 / 7;
+}
+
+.hero-v2 .entrada__texto {
+  grid-column: 8 / 13;
+}
+
+.hero-v2__artista {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.hero-v2__retrato {
+  flex: none;
+  width: clamp(5.5rem, 4rem + 3.5vw, 8rem);
+  aspect-ratio: 3 / 4;
+  outline: 1px solid var(--filete-forte);
+  outline-offset: 5px;
+}
+
+.hero-v2__artista .etiqueta {
+  max-width: 14rem;
+}
+
+@media (max-width: 79.99rem) {
+  .hero-v2 .entrada__obra {
+    grid-column: 1 / 7;
+  }
+
+  .hero-v2 .entrada__texto {
+    grid-column: 7 / 13;
+  }
+}
+
+@media (max-width: 63.99rem) {
+  .hero-v2 .entrada__obra,
+  .hero-v2 .entrada__texto {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .hero-v2 .entrada__obra {
+    grid-column: 1 / 7;
+  }
+
+  .hero-v2 .entrada__texto {
+    grid-column: 7 / -1;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hero-v2__artista {
+    order: 1;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-v2__retrato {
+    width: 5rem;
+  }
+}

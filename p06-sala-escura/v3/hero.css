@@ -1,0 +1,163 @@
+.hero-v3 {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-top: calc(var(--topo) + clamp(1rem, 4vh, 3rem));
+  padding-bottom: clamp(2.5rem, 6vh, 4.5rem);
+  row-gap: clamp(2rem, 5vh, 3.5rem);
+  align-content: center;
+}
+
+.hero-v3__texto {
+  grid-column: 2 / span 7;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.hero-v3__titulo {
+  font-size: clamp(3.5rem, 1.8rem + 6.4vw, 7.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+}
+
+.hero-v3__parede {
+  font-family: var(--fonte-titulo);
+  font-size: var(--fs-lead);
+  line-height: 1.36;
+  max-width: 36ch;
+}
+
+.hero-v3__retrato {
+  grid-column: 9 / span 3;
+  grid-row: 1 / span 2;
+  align-self: start;
+}
+
+.hero-v3__retrato .retrato {
+  aspect-ratio: 3 / 4;
+}
+
+.hero-v3__retrato .etiqueta {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--filete-forte);
+}
+
+.hero-v3__indice {
+  grid-column: 2 / span 7;
+  grid-row: 2;
+}
+
+.hero-v3__rotulo {
+  margin-bottom: 0.9rem;
+  font-size: var(--fs-etiqueta);
+  letter-spacing: 0.04em;
+  color: var(--lilas);
+}
+
+.placas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gutter);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.placa {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: 0.85rem;
+  height: 100%;
+  padding: 0.85rem 0 0.25rem;
+  border-top: 1px solid var(--filete-forte);
+  text-decoration: none;
+  color: var(--osso);
+}
+
+.placa__imagem {
+  grid-row: 1 / span 3;
+  width: 3.25rem;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  filter: brightness(0.38) saturate(0.5);
+  transition: filter 1s var(--ease-luz);
+}
+
+.placa__numero {
+  font-size: var(--fs-etiqueta);
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--lilas);
+}
+
+.placa__nome {
+  font-family: var(--fonte-titulo);
+  font-size: 1.25rem;
+  line-height: 1.15;
+  transition: color 0.5s var(--ease-luz);
+}
+
+.placa__descricao {
+  margin-top: 0.3rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--lilas);
+}
+
+.placa:hover .placa__imagem,
+.placa:focus-visible .placa__imagem {
+  filter: none;
+}
+
+.placa:hover .placa__nome,
+.placa:focus-visible .placa__nome {
+  color: var(--luz);
+}
+
+.hero-v3__acoes {
+  grid-column: 2 / span 7;
+  grid-row: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.75rem;
+}
+
+@media (max-width: 79.99rem) {
+  .hero-v3__texto,
+  .hero-v3__indice,
+  .hero-v3__acoes {
+    grid-column: 1 / span 8;
+  }
+
+  .hero-v3__retrato {
+    grid-column: 9 / span 4;
+  }
+}
+
+@media (max-width: 63.99rem) {
+  .placas {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .placa {
+    padding-bottom: 0.85rem;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hero-v3 {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding-top: calc(var(--topo) + 0.5rem);
+    row-gap: 2rem;
+  }
+
+  .hero-v3__retrato {
+    width: 64%;
+  }
+}
