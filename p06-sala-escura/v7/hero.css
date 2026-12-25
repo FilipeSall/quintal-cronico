@@ -1,0 +1,118 @@
+.hero-v7 {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: auto 1fr;
+  column-gap: var(--gutter);
+  row-gap: clamp(1.5rem, 4vh, 3rem);
+  min-height: 100vh;
+  min-height: 100svh;
+  max-width: 100rem;
+  margin-inline: auto;
+  padding: calc(var(--topo) + clamp(0.5rem, 2vh, 1.5rem)) var(--margem) clamp(2rem, 5vh, 4rem);
+  isolation: isolate;
+}
+
+.hero-v7__titulo {
+  grid-column: 1 / -1;
+  font-size: clamp(3.25rem, 0.8rem + 8.6vw, 6rem);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.hero-v7__fala {
+  grid-column: 1 / span 4;
+  align-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(1rem, 2vw, 1.4rem);
+}
+
+.hero-v7__citacao {
+  font-family: var(--fonte-titulo);
+  font-style: italic;
+  font-size: var(--fs-citacao);
+  line-height: 1.25;
+  max-width: 18ch;
+  color: var(--luz);
+}
+
+.hero-v7__palco {
+  grid-column: 5 / span 4;
+  align-self: center;
+}
+
+.lanterna--palco {
+  aspect-ratio: 4 / 5;
+  width: min(100%, 62vh * 0.8);
+  width: min(100%, 62svh * 0.8);
+  margin-inline: auto;
+}
+
+.lanterna--palco img {
+  object-position: 58% 40%;
+}
+
+.hero-v7__palco .etiqueta {
+  margin-top: 0.8rem;
+  justify-content: center;
+}
+
+.hero-v7__frentes {
+  grid-column: 9 / span 4;
+  align-self: end;
+}
+
+.hero-v7__frentes .entrada__lanterna-controle {
+  max-width: none;
+}
+
+@media (max-width: 63.99rem) {
+  .hero-v7 {
+    grid-template-rows: auto;
+  }
+
+  .hero-v7__palco {
+    grid-column: 1 / span 6;
+    grid-row: 2;
+  }
+
+  .hero-v7__fala {
+    grid-column: 7 / -1;
+    grid-row: 2;
+    align-self: center;
+  }
+
+  .hero-v7__frentes {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hero-v7 {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .hero-v7__titulo {
+    text-align: left;
+    white-space: normal;
+  }
+
+  .hero-v7__palco {
+    order: 2;
+  }
+
+  .hero-v7__fala {
+    order: 3;
+  }
+
+  .hero-v7__frentes {
+    order: 4;
+  }
+}

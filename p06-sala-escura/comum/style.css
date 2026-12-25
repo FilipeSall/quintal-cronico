@@ -1749,8 +1749,8 @@ article[id] {
 
 .hero-projetos a {
   display: grid;
-  grid-template-columns: 1.75rem minmax(0, 1fr);
-  column-gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 0.15rem;
   padding: 0.8rem 0 0.85rem;
   border-top: 1px solid var(--filete);
   text-decoration: none;
